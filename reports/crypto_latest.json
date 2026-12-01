@@ -1,31 +1,27 @@
 {
-  "cash": 11.66130617,
+  "cash": 0.0,
   "cost_bps_per_side": 10.0,
   "data_errors": {},
-  "drawdown_from_peak_pct": -24.23797,
-  "equity": 11.66130617,
-  "last_processed_bar": "2026-11-30T14:30:00+00:00",
+  "drawdown_from_peak_pct": -24.30462,
+  "equity": 11.65104751,
+  "last_processed_bar": "2026-12-01T05:00:00+00:00",
   "marks_usdt": {
-    "BTCUSDT": 59312.59,
-    "ETHUSDT": 1648.11,
-    "SOLUSDT": 71.03
+    "BTCUSDT": 60558.69,
+    "ETHUSDT": 1701.59,
+    "SOLUSDT": 73.5
   },
   "mode": "paper_only",
   "note": "Public market data and simulated fills only. No exchange credentials or real orders.",
   "peak_equity": 15.39201938,
-  "pnl_usdt": -3.33869383,
-  "position": null,
+  "pnl_usdt": -3.34895249,
+  "position": {
+    "entry_price": 60612.011459999994,
+    "entry_time": "2026-12-01T05:00:00+00:00",
+    "quantity": 0.00019239266097463147,
+    "strategy": "trend",
+    "symbol": "BTCUSDT"
+  },
   "recent_trades": [
-    {
-      "cost_bps_per_side": 10.0,
-      "fill_price": 68.94887999999999,
-      "quantity": 0.16208642969895476,
-      "reference_price": 68.88,
-      "side": "BUY",
-      "strategy": "trend",
-      "symbol": "SOLUSDT",
-      "time": "2026-11-25T06:40:00+00:00"
-    },
     {
       "cost_bps_per_side": 10.0,
       "fill_price": 70.83909,
@@ -125,9 +121,19 @@
       "strategy": "mean_reversion",
       "symbol": "BTCUSDT",
       "time": "2026-11-28T18:30:00+00:00"
+    },
+    {
+      "cost_bps_per_side": 10.0,
+      "fill_price": 60612.011459999994,
+      "quantity": 0.00019239266097463147,
+      "reference_price": 60551.46,
+      "side": "BUY",
+      "strategy": "trend",
+      "symbol": "BTCUSDT",
+      "time": "2026-12-01T05:00:00+00:00"
     }
   ],
-  "return_pct": -22.25796,
+  "return_pct": -22.32635,
   "starting_cash": 15.0,
   "status": "updated",
   "symbols": [
@@ -135,6 +141,6 @@
     "ETHUSDT",
     "SOLUSDT"
   ],
-  "trade_count": 88,
-  "updated_at": "2026-11-30T14:38:04.121631+00:00"
+  "trade_count": 89,
+  "updated_at": "2026-12-01T05:08:22.851161+00:00"
 }
