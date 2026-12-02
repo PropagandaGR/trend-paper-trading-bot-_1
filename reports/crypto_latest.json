@@ -4,11 +4,11 @@
   "data_errors": {},
   "drawdown_from_peak_pct": -25.60066,
   "equity": 11.45156107,
-  "last_processed_bar": "2026-12-01T23:45:00+00:00",
+  "last_processed_bar": "2026-12-02T20:00:00+00:00",
   "marks_usdt": {
-    "BTCUSDT": 59644.06,
-    "ETHUSDT": 1662.84,
-    "SOLUSDT": 72.57
+    "BTCUSDT": 59747.93,
+    "ETHUSDT": 1678.06,
+    "SOLUSDT": 72.63
   },
   "mode": "paper_only",
   "note": "Public market data and simulated fills only. No exchange credentials or real orders.",
@@ -136,5 +136,5 @@
     "SOLUSDT"
   ],
   "trade_count": 90,
-  "updated_at": "2026-12-01T23:52:48.696185+00:00"
+  "updated_at": "2026-12-02T20:07:11.179472+00:00"
 }
