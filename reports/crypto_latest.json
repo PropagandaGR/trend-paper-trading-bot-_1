@@ -1,31 +1,27 @@
 {
-  "cash": 9.79382237,
+  "cash": 0.0,
   "cost_bps_per_side": 10.0,
   "data_errors": {},
-  "drawdown_from_peak_pct": -36.37078,
-  "equity": 9.79382237,
-  "last_processed_bar": "2026-12-05T01:50:00+00:00",
+  "drawdown_from_peak_pct": -37.2206,
+  "equity": 9.66301728,
+  "last_processed_bar": "2026-12-05T10:25:00+00:00",
   "marks_usdt": {
-    "BTCUSDT": 43295.54,
-    "ETHUSDT": 1361.39,
-    "SOLUSDT": 55.0
+    "BTCUSDT": 43665.26,
+    "ETHUSDT": 1392.51,
+    "SOLUSDT": 56.52
   },
   "mode": "paper_only",
   "note": "Public market data and simulated fills only. No exchange credentials or real orders.",
   "peak_equity": 15.39201938,
-  "pnl_usdt": -5.20617763,
-  "position": null,
+  "pnl_usdt": -5.33698272,
+  "position": {
+    "entry_price": 1411.3599499999998,
+    "entry_time": "2026-12-05T10:25:00+00:00",
+    "quantity": 0.0069392803515594065,
+    "strategy": "trend",
+    "symbol": "ETHUSDT"
+  },
   "recent_trades": [
-    {
-      "cost_bps_per_side": 10.0,
-      "fill_price": 72.54247,
-      "quantity": 0.15999428621977516,
-      "reference_price": 72.47,
-      "side": "BUY",
-      "strategy": "trend",
-      "symbol": "SOLUSDT",
-      "time": "2026-11-27T02:10:00+00:00"
-    },
     {
       "cost_bps_per_side": 10.0,
       "fill_price": 73.33659,
@@ -125,9 +121,19 @@
       "strategy": "trend",
       "symbol": "ETHUSDT",
       "time": "2026-12-05T01:50:00+00:00"
+    },
+    {
+      "cost_bps_per_side": 10.0,
+      "fill_price": 1411.3599499999998,
+      "quantity": 0.0069392803515594065,
+      "reference_price": 1409.95,
+      "side": "BUY",
+      "strategy": "trend",
+      "symbol": "ETHUSDT",
+      "time": "2026-12-05T10:25:00+00:00"
     }
   ],
-  "return_pct": -34.70785,
+  "return_pct": -35.57988,
   "starting_cash": 15.0,
   "status": "updated",
   "symbols": [
@@ -135,6 +141,6 @@
     "ETHUSDT",
     "SOLUSDT"
   ],
-  "trade_count": 92,
-  "updated_at": "2026-12-05T01:58:34.789262+00:00"
+  "trade_count": 93,
+  "updated_at": "2026-12-05T10:31:25.315516+00:00"
 }
