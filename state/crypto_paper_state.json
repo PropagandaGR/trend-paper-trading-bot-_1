@@ -1,8 +1,14 @@
 {
-  "cash": 9.469962914716149,
-  "last_processed_bar": "2026-12-07T12:35:00+00:00",
+  "cash": 0.0,
+  "last_processed_bar": "2026-12-07T16:10:00+00:00",
   "peak_equity": 15.392019376335298,
-  "position": null,
+  "position": {
+    "entry_price": 48001.39344,
+    "entry_time": "2026-12-07T16:10:00+00:00",
+    "quantity": 0.00019728516686819226,
+    "strategy": "trend",
+    "symbol": "BTCUSDT"
+  },
   "trades": [
     {
       "cost_bps_per_side": 10.0,
@@ -1081,6 +1087,16 @@
       "strategy": "trend",
       "symbol": "SOLUSDT",
       "time": "2026-12-07T12:35:00+00:00"
+    },
+    {
+      "cost_bps_per_side": 10.0,
+      "fill_price": 48001.39344,
+      "quantity": 0.00019728516686819226,
+      "reference_price": 47953.44,
+      "side": "BUY",
+      "strategy": "trend",
+      "symbol": "BTCUSDT",
+      "time": "2026-12-07T16:10:00+00:00"
     }
   ]
 }
