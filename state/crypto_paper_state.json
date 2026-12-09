@@ -1,14 +1,8 @@
 {
-  "cash": 0.0,
-  "last_processed_bar": "2026-12-08T16:45:00+00:00",
+  "cash": 9.259049670717294,
+  "last_processed_bar": "2026-12-09T02:10:00+00:00",
   "peak_equity": 15.392019376335298,
-  "position": {
-    "entry_price": 59.17911999999999,
-    "entry_time": "2026-12-08T16:45:00+00:00",
-    "quantity": 0.15478152953750834,
-    "strategy": "trend",
-    "symbol": "SOLUSDT"
-  },
+  "position": null,
   "trades": [
     {
       "cost_bps_per_side": 10.0,
@@ -1119,6 +1113,18 @@
       "strategy": "trend",
       "symbol": "SOLUSDT",
       "time": "2026-12-08T16:45:00+00:00"
+    },
+    {
+      "cost_bps_per_side": 10.0,
+      "fill_price": 59.82012,
+      "quantity": 0.15478152953750834,
+      "realized_pnl": 0.09921496043354416,
+      "reason": "trend_momentum_or_rsi_exit",
+      "reference_price": 59.88,
+      "side": "SELL",
+      "strategy": "trend",
+      "symbol": "SOLUSDT",
+      "time": "2026-12-09T02:10:00+00:00"
     }
   ]
 }
