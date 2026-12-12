@@ -1,14 +1,8 @@
 {
-  "cash": 0.0,
-  "last_processed_bar": "2026-12-11T10:55:00+00:00",
+  "cash": 8.92213117992257,
+  "last_processed_bar": "2026-12-12T04:00:00+00:00",
   "peak_equity": 15.392019376335298,
-  "position": {
-    "entry_price": 1464.1727099999998,
-    "entry_time": "2026-12-11T10:55:00+00:00",
-    "quantity": 0.006126859786487342,
-    "strategy": "trend",
-    "symbol": "ETHUSDT"
-  },
+  "position": null,
   "trades": [
     {
       "cost_bps_per_side": 10.0,
@@ -1163,6 +1157,18 @@
       "strategy": "trend",
       "symbol": "ETHUSDT",
       "time": "2026-12-11T10:55:00+00:00"
+    },
+    {
+      "cost_bps_per_side": 10.0,
+      "fill_price": 1456.23231,
+      "quantity": 0.006126859786487342,
+      "realized_pnl": -0.048649717448622454,
+      "reason": "trend_momentum_or_rsi_exit",
+      "reference_price": 1457.69,
+      "side": "SELL",
+      "strategy": "trend",
+      "symbol": "ETHUSDT",
+      "time": "2026-12-12T04:00:00+00:00"
     }
   ]
 }
