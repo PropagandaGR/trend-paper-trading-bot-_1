@@ -1,31 +1,27 @@
 {
-  "cash": 10.01774537,
+  "cash": 0.0,
   "cost_bps_per_side": 10.0,
   "data_errors": {},
-  "drawdown_from_peak_pct": -34.91598,
-  "equity": 10.01774537,
-  "last_processed_bar": "2026-12-18T09:20:00+00:00",
+  "drawdown_from_peak_pct": -35.05379,
+  "equity": 9.99653273,
+  "last_processed_bar": "2026-12-18T15:50:00+00:00",
   "marks_usdt": {
-    "BTCUSDT": 44607.89,
-    "ETHUSDT": 1431.22,
-    "SOLUSDT": 55.29
+    "BTCUSDT": 45011.32,
+    "ETHUSDT": 1480.98,
+    "SOLUSDT": 56.06
   },
   "mode": "paper_only",
   "note": "Public market data and simulated fills only. No exchange credentials or real orders.",
   "peak_equity": 15.39201938,
-  "pnl_usdt": -4.98225463,
-  "position": null,
+  "pnl_usdt": -5.00346727,
+  "position": {
+    "entry_price": 1484.12264,
+    "entry_time": "2026-12-18T15:50:00+00:00",
+    "quantity": 0.006749944447142417,
+    "strategy": "trend",
+    "symbol": "ETHUSDT"
+  },
   "recent_trades": [
-    {
-      "cost_bps_per_side": 10.0,
-      "fill_price": 1465.14368,
-      "quantity": 0.006089594694168541,
-      "reference_price": 1463.68,
-      "side": "BUY",
-      "strategy": "breakout",
-      "symbol": "ETHUSDT",
-      "time": "2026-12-12T19:35:00+00:00"
-    },
     {
       "cost_bps_per_side": 10.0,
       "fill_price": 1490.87763,
@@ -125,9 +121,19 @@
       "strategy": "mean_reversion",
       "symbol": "ETHUSDT",
       "time": "2026-12-18T02:55:00+00:00"
+    },
+    {
+      "cost_bps_per_side": 10.0,
+      "fill_price": 1484.12264,
+      "quantity": 0.006749944447142417,
+      "reference_price": 1482.64,
+      "side": "BUY",
+      "strategy": "trend",
+      "symbol": "ETHUSDT",
+      "time": "2026-12-18T15:50:00+00:00"
     }
   ],
-  "return_pct": -33.21503,
+  "return_pct": -33.35645,
   "starting_cash": 15.0,
   "status": "updated",
   "symbols": [
@@ -135,6 +141,6 @@
     "ETHUSDT",
     "SOLUSDT"
   ],
-  "trade_count": 116,
-  "updated_at": "2026-12-18T09:27:37.683419+00:00"
+  "trade_count": 117,
+  "updated_at": "2026-12-18T15:55:23.999872+00:00"
 }
