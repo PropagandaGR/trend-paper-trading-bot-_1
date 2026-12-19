@@ -2,18 +2,18 @@
   "cash": 0.0,
   "cost_bps_per_side": 10.0,
   "data_errors": {},
-  "drawdown_from_peak_pct": -33.87582,
-  "equity": 10.17784696,
-  "last_processed_bar": "2026-12-19T19:00:00+00:00",
+  "drawdown_from_peak_pct": -33.30178,
+  "equity": 10.26620222,
+  "last_processed_bar": "2026-12-19T21:55:00+00:00",
   "marks_usdt": {
-    "BTCUSDT": 46948.39,
-    "ETHUSDT": 1548.06,
-    "SOLUSDT": 59.9
+    "BTCUSDT": 47217.0,
+    "ETHUSDT": 1561.58,
+    "SOLUSDT": 60.42
   },
   "mode": "paper_only",
   "note": "Public market data and simulated fills only. No exchange credentials or real orders.",
   "peak_equity": 15.39201938,
-  "pnl_usdt": -4.82215304,
+  "pnl_usdt": -4.73379778,
   "position": {
     "entry_price": 60.530469999999994,
     "entry_time": "2026-12-19T15:00:00+00:00",
@@ -133,7 +133,7 @@
       "time": "2026-12-19T15:00:00+00:00"
     }
   ],
-  "return_pct": -32.14769,
+  "return_pct": -31.55865,
   "starting_cash": 15.0,
   "status": "updated",
   "symbols": [
@@ -142,5 +142,5 @@
     "SOLUSDT"
   ],
   "trade_count": 121,
-  "updated_at": "2026-12-19T19:06:02.542272+00:00"
+  "updated_at": "2026-12-19T22:04:16.892755+00:00"
 }
