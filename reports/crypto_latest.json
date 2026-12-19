@@ -1,31 +1,27 @@
 {
-  "cash": 10.28497262,
+  "cash": 0.0,
   "cost_bps_per_side": 10.0,
   "data_errors": {},
-  "drawdown_from_peak_pct": -33.17984,
-  "equity": 10.28497262,
-  "last_processed_bar": "2026-12-19T09:15:00+00:00",
+  "drawdown_from_peak_pct": -33.29075,
+  "equity": 10.26790136,
+  "last_processed_bar": "2026-12-19T15:00:00+00:00",
   "marks_usdt": {
-    "BTCUSDT": 46980.44,
-    "ETHUSDT": 1565.3,
-    "SOLUSDT": 60.22
+    "BTCUSDT": 47344.98,
+    "ETHUSDT": 1560.8,
+    "SOLUSDT": 60.43
   },
   "mode": "paper_only",
   "note": "Public market data and simulated fills only. No exchange credentials or real orders.",
   "peak_equity": 15.39201938,
-  "pnl_usdt": -4.71502738,
-  "position": null,
+  "pnl_usdt": -4.73209864,
+  "position": {
+    "entry_price": 60.530469999999994,
+    "entry_time": "2026-12-19T15:00:00+00:00",
+    "quantity": 0.16991397256874052,
+    "strategy": "trend",
+    "symbol": "SOLUSDT"
+  },
   "recent_trades": [
-    {
-      "cost_bps_per_side": 10.0,
-      "fill_price": 1319.1778599999998,
-      "quantity": 0.007012674169430741,
-      "reference_price": 1317.86,
-      "side": "BUY",
-      "strategy": "mean_reversion",
-      "symbol": "ETHUSDT",
-      "time": "2026-12-16T15:35:00+00:00"
-    },
     {
       "cost_bps_per_side": 10.0,
       "fill_price": 1401.44715,
@@ -125,9 +121,19 @@
       "strategy": "trend",
       "symbol": "BTCUSDT",
       "time": "2026-12-19T03:05:00+00:00"
+    },
+    {
+      "cost_bps_per_side": 10.0,
+      "fill_price": 60.530469999999994,
+      "quantity": 0.16991397256874052,
+      "reference_price": 60.47,
+      "side": "BUY",
+      "strategy": "trend",
+      "symbol": "SOLUSDT",
+      "time": "2026-12-19T15:00:00+00:00"
     }
   ],
-  "return_pct": -31.43352,
+  "return_pct": -31.54732,
   "starting_cash": 15.0,
   "status": "updated",
   "symbols": [
@@ -135,6 +141,6 @@
     "ETHUSDT",
     "SOLUSDT"
   ],
-  "trade_count": 120,
-  "updated_at": "2026-12-19T09:21:51.930019+00:00"
+  "trade_count": 121,
+  "updated_at": "2026-12-19T15:06:01.844620+00:00"
 }
