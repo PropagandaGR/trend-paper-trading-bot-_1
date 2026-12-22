@@ -2,48 +2,26 @@
   "cash": 0.0,
   "cost_bps_per_side": 10.0,
   "data_errors": {},
-  "drawdown_from_peak_pct": -34.33476,
-  "equity": 10.10720707,
-  "last_processed_bar": "2026-12-22T15:50:00+00:00",
+  "drawdown_from_peak_pct": -31.84005,
+  "equity": 10.49119324,
+  "last_processed_bar": "2026-12-22T21:15:00+00:00",
   "marks_usdt": {
-    "BTCUSDT": 45520.44,
-    "ETHUSDT": 1475.77,
-    "SOLUSDT": 57.65
+    "BTCUSDT": 47253.26,
+    "ETHUSDT": 1525.84,
+    "SOLUSDT": 59.96
   },
   "mode": "paper_only",
   "note": "Public market data and simulated fills only. No exchange credentials or real orders.",
   "peak_equity": 15.39201938,
-  "pnl_usdt": -4.89279293,
+  "pnl_usdt": -4.50880676,
   "position": {
-    "entry_price": 57.80774999999999,
-    "entry_time": "2026-12-22T15:50:00+00:00",
-    "quantity": 0.17532015725765585,
+    "entry_price": 60.28021999999999,
+    "entry_time": "2026-12-22T21:15:00+00:00",
+    "quantity": 0.17496986723316504,
     "strategy": "trend",
     "symbol": "SOLUSDT"
   },
   "recent_trades": [
-    {
-      "cost_bps_per_side": 10.0,
-      "fill_price": 1497.7008,
-      "quantity": 0.006749944447142417,
-      "realized_pnl": 0.09165182569441122,
-      "reason": "trend_momentum_or_rsi_exit",
-      "reference_price": 1499.2,
-      "side": "SELL",
-      "strategy": "trend",
-      "symbol": "ETHUSDT",
-      "time": "2026-12-18T20:20:00+00:00"
-    },
-    {
-      "cost_bps_per_side": 10.0,
-      "fill_price": 45859.84402999999,
-      "quantity": 0.0002204411596303625,
-      "reference_price": 45814.03,
-      "side": "BUY",
-      "strategy": "trend",
-      "symbol": "BTCUSDT",
-      "time": "2026-12-18T23:45:00+00:00"
-    },
     {
       "cost_bps_per_side": 10.0,
       "fill_price": 46656.316979999996,
@@ -131,9 +109,31 @@
       "strategy": "trend",
       "symbol": "SOLUSDT",
       "time": "2026-12-22T15:50:00+00:00"
+    },
+    {
+      "cost_bps_per_side": 10.0,
+      "fill_price": 60.15978,
+      "quantity": 0.17532015725765585,
+      "realized_pnl": 0.4123582694747263,
+      "reason": "trend_momentum_or_rsi_exit",
+      "reference_price": 60.22,
+      "side": "SELL",
+      "strategy": "trend",
+      "symbol": "SOLUSDT",
+      "time": "2026-12-22T21:15:00+00:00"
+    },
+    {
+      "cost_bps_per_side": 10.0,
+      "fill_price": 60.28021999999999,
+      "quantity": 0.17496986723316504,
+      "reference_price": 60.22,
+      "side": "BUY",
+      "strategy": "trend",
+      "symbol": "SOLUSDT",
+      "time": "2026-12-22T21:15:00+00:00"
     }
   ],
-  "return_pct": -32.61862,
+  "return_pct": -30.05871,
   "starting_cash": 15.0,
   "status": "updated",
   "symbols": [
@@ -141,6 +141,6 @@
     "ETHUSDT",
     "SOLUSDT"
   ],
-  "trade_count": 127,
-  "updated_at": "2026-12-22T15:59:31.412714+00:00"
+  "trade_count": 129,
+  "updated_at": "2026-12-22T21:23:56.430177+00:00"
 }
