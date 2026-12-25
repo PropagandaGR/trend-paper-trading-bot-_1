@@ -1,31 +1,27 @@
 {
-  "cash": 10.2862023,
+  "cash": 0.0,
   "cost_bps_per_side": 10.0,
   "data_errors": {},
-  "drawdown_from_peak_pct": -33.17185,
-  "equity": 10.2862023,
-  "last_processed_bar": "2026-12-25T14:35:00+00:00",
+  "drawdown_from_peak_pct": -33.35204,
+  "equity": 10.25846748,
+  "last_processed_bar": "2026-12-25T20:10:00+00:00",
   "marks_usdt": {
-    "BTCUSDT": 49506.27,
-    "ETHUSDT": 1579.81,
-    "SOLUSDT": 61.33
+    "BTCUSDT": 49359.51,
+    "ETHUSDT": 1574.71,
+    "SOLUSDT": 60.89
   },
   "mode": "paper_only",
   "note": "Public market data and simulated fills only. No exchange credentials or real orders.",
   "peak_equity": 15.39201938,
-  "pnl_usdt": -4.7137977,
-  "position": null,
+  "pnl_usdt": -4.74153252,
+  "position": {
+    "entry_price": 1578.96739,
+    "entry_time": "2026-12-25T20:10:00+00:00",
+    "quantity": 0.006514512182702337,
+    "strategy": "trend",
+    "symbol": "ETHUSDT"
+  },
   "recent_trades": [
-    {
-      "cost_bps_per_side": 10.0,
-      "fill_price": 60.28021999999999,
-      "quantity": 0.17496986723316504,
-      "reference_price": 60.22,
-      "side": "BUY",
-      "strategy": "trend",
-      "symbol": "SOLUSDT",
-      "time": "2026-12-22T21:15:00+00:00"
-    },
     {
       "cost_bps_per_side": 10.0,
       "fill_price": 59.280660000000005,
@@ -125,9 +121,19 @@
       "strategy": "trend",
       "symbol": "SOLUSDT",
       "time": "2026-12-25T06:55:00+00:00"
+    },
+    {
+      "cost_bps_per_side": 10.0,
+      "fill_price": 1578.96739,
+      "quantity": 0.006514512182702337,
+      "reference_price": 1577.39,
+      "side": "BUY",
+      "strategy": "trend",
+      "symbol": "ETHUSDT",
+      "time": "2026-12-25T20:10:00+00:00"
     }
   ],
-  "return_pct": -31.42532,
+  "return_pct": -31.61022,
   "starting_cash": 15.0,
   "status": "updated",
   "symbols": [
@@ -135,6 +141,6 @@
     "ETHUSDT",
     "SOLUSDT"
   ],
-  "trade_count": 138,
-  "updated_at": "2026-12-25T14:43:57.235001+00:00"
+  "trade_count": 139,
+  "updated_at": "2026-12-25T20:15:57.570210+00:00"
 }
