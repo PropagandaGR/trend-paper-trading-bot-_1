@@ -1,31 +1,27 @@
 {
-  "cash": 10.23668104,
+  "cash": 0.0,
   "cost_bps_per_side": 10.0,
   "data_errors": {},
-  "drawdown_from_peak_pct": -33.49358,
-  "equity": 10.23668104,
-  "last_processed_bar": "2026-12-24T20:25:00+00:00",
+  "drawdown_from_peak_pct": -33.62503,
+  "equity": 10.21644827,
+  "last_processed_bar": "2026-12-25T00:35:00+00:00",
   "marks_usdt": {
-    "BTCUSDT": 48351.02,
-    "ETHUSDT": 1538.89,
-    "SOLUSDT": 59.97
+    "BTCUSDT": 49177.56,
+    "ETHUSDT": 1559.46,
+    "SOLUSDT": 61.26
   },
   "mode": "paper_only",
   "note": "Public market data and simulated fills only. No exchange credentials or real orders.",
   "peak_equity": 15.39201938,
-  "pnl_usdt": -4.76331896,
-  "position": null,
+  "pnl_usdt": -4.78355173,
+  "position": {
+    "entry_price": 61.381319999999995,
+    "entry_time": "2026-12-25T00:35:00+00:00",
+    "quantity": 0.16677192738972713,
+    "strategy": "trend",
+    "symbol": "SOLUSDT"
+  },
   "recent_trades": [
-    {
-      "cost_bps_per_side": 10.0,
-      "fill_price": 57.80774999999999,
-      "quantity": 0.17532015725765585,
-      "reference_price": 57.75,
-      "side": "BUY",
-      "strategy": "trend",
-      "symbol": "SOLUSDT",
-      "time": "2026-12-22T15:50:00+00:00"
-    },
     {
       "cost_bps_per_side": 10.0,
       "fill_price": 60.15978,
@@ -125,9 +121,19 @@
       "strategy": "trend",
       "symbol": "SOLUSDT",
       "time": "2026-12-24T20:25:00+00:00"
+    },
+    {
+      "cost_bps_per_side": 10.0,
+      "fill_price": 61.381319999999995,
+      "quantity": 0.16677192738972713,
+      "reference_price": 61.32,
+      "side": "BUY",
+      "strategy": "trend",
+      "symbol": "SOLUSDT",
+      "time": "2026-12-25T00:35:00+00:00"
     }
   ],
-  "return_pct": -31.75546,
+  "return_pct": -31.89034,
   "starting_cash": 15.0,
   "status": "updated",
   "symbols": [
@@ -135,6 +141,6 @@
     "ETHUSDT",
     "SOLUSDT"
   ],
-  "trade_count": 136,
-  "updated_at": "2026-12-24T20:33:53.196747+00:00"
+  "trade_count": 137,
+  "updated_at": "2026-12-25T00:43:26.317236+00:00"
 }
