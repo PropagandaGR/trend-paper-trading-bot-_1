@@ -1,39 +1,21 @@
 {
-  "cash": 0.0,
+  "cash": 10.27008734,
   "cost_bps_per_side": 10.0,
   "data_errors": {},
-  "drawdown_from_peak_pct": -33.41022,
-  "equity": 10.24951248,
-  "last_processed_bar": "2026-12-27T01:25:00+00:00",
+  "drawdown_from_peak_pct": -33.27654,
+  "equity": 10.27008734,
+  "last_processed_bar": "2026-12-27T07:35:00+00:00",
   "marks_usdt": {
-    "BTCUSDT": 49318.64,
-    "ETHUSDT": 1581.18,
-    "SOLUSDT": 59.86
+    "BTCUSDT": 49579.93,
+    "ETHUSDT": 1591.05,
+    "SOLUSDT": 60.29
   },
   "mode": "paper_only",
   "note": "Public market data and simulated fills only. No exchange credentials or real orders.",
   "peak_equity": 15.39201938,
-  "pnl_usdt": -4.75048752,
-  "position": {
-    "entry_price": 1582.0804999999998,
-    "entry_time": "2026-12-27T01:25:00+00:00",
-    "quantity": 0.006482192083243393,
-    "strategy": "trend",
-    "symbol": "ETHUSDT"
-  },
+  "pnl_usdt": -4.72991266,
+  "position": null,
   "recent_trades": [
-    {
-      "cost_bps_per_side": 10.0,
-      "fill_price": 1523.26521,
-      "quantity": 0.006698879875544571,
-      "realized_pnl": -0.010906848258164459,
-      "reason": "trend_momentum_or_rsi_exit",
-      "reference_price": 1524.79,
-      "side": "SELL",
-      "strategy": "trend",
-      "symbol": "ETHUSDT",
-      "time": "2026-12-24T00:55:00+00:00"
-    },
     {
       "cost_bps_per_side": 10.0,
       "fill_price": 59.73967999999999,
@@ -131,9 +113,21 @@
       "strategy": "trend",
       "symbol": "ETHUSDT",
       "time": "2026-12-27T01:25:00+00:00"
+    },
+    {
+      "cost_bps_per_side": 10.0,
+      "fill_price": 1584.3540600000001,
+      "quantity": 0.006482192083243393,
+      "realized_pnl": 0.01473765263278004,
+      "reason": "trend_momentum_or_rsi_exit",
+      "reference_price": 1585.94,
+      "side": "SELL",
+      "strategy": "trend",
+      "symbol": "ETHUSDT",
+      "time": "2026-12-27T07:35:00+00:00"
     }
   ],
-  "return_pct": -31.66992,
+  "return_pct": -31.53275,
   "starting_cash": 15.0,
   "status": "updated",
   "symbols": [
@@ -141,6 +135,6 @@
     "ETHUSDT",
     "SOLUSDT"
   ],
-  "trade_count": 143,
-  "updated_at": "2026-12-27T01:31:23.906977+00:00"
+  "trade_count": 144,
+  "updated_at": "2026-12-27T07:44:37.969945+00:00"
 }
