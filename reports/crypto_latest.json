@@ -1,31 +1,27 @@
 {
-  "cash": 10.30181453,
+  "cash": 0.0,
   "cost_bps_per_side": 10.0,
   "data_errors": {},
-  "drawdown_from_peak_pct": -33.07042,
-  "equity": 10.30181453,
-  "last_processed_bar": "2026-12-28T10:45:00+00:00",
+  "drawdown_from_peak_pct": -33.06122,
+  "equity": 10.3032307,
+  "last_processed_bar": "2026-12-28T21:05:00+00:00",
   "marks_usdt": {
-    "BTCUSDT": 48216.27,
-    "ETHUSDT": 1534.74,
-    "SOLUSDT": 58.58
+    "BTCUSDT": 48696.8,
+    "ETHUSDT": 1557.67,
+    "SOLUSDT": 59.35
   },
   "mode": "paper_only",
   "note": "Public market data and simulated fills only. No exchange credentials or real orders.",
   "peak_equity": 15.39201938,
-  "pnl_usdt": -4.69818547,
-  "position": null,
+  "pnl_usdt": -4.6967693,
+  "position": {
+    "entry_price": 1557.4559,
+    "entry_time": "2026-12-28T21:05:00+00:00",
+    "quantity": 0.0066145144356542784,
+    "strategy": "trend",
+    "symbol": "ETHUSDT"
+  },
   "recent_trades": [
-    {
-      "cost_bps_per_side": 10.0,
-      "fill_price": 61.381319999999995,
-      "quantity": 0.16677192738972713,
-      "reference_price": 61.32,
-      "side": "BUY",
-      "strategy": "trend",
-      "symbol": "SOLUSDT",
-      "time": "2026-12-25T00:35:00+00:00"
-    },
     {
       "cost_bps_per_side": 10.0,
       "fill_price": 61.67826,
@@ -125,9 +121,19 @@
       "strategy": "trend",
       "symbol": "BTCUSDT",
       "time": "2026-12-27T19:15:00+00:00"
+    },
+    {
+      "cost_bps_per_side": 10.0,
+      "fill_price": 1557.4559,
+      "quantity": 0.0066145144356542784,
+      "reference_price": 1555.9,
+      "side": "BUY",
+      "strategy": "trend",
+      "symbol": "ETHUSDT",
+      "time": "2026-12-28T21:05:00+00:00"
     }
   ],
-  "return_pct": -31.32124,
+  "return_pct": -31.3118,
   "starting_cash": 15.0,
   "status": "updated",
   "symbols": [
@@ -135,6 +141,6 @@
     "ETHUSDT",
     "SOLUSDT"
   ],
-  "trade_count": 146,
-  "updated_at": "2026-12-28T10:54:07.302652+00:00"
+  "trade_count": 147,
+  "updated_at": "2026-12-28T21:11:59.693625+00:00"
 }
