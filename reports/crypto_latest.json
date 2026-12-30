@@ -1,31 +1,27 @@
 {
-  "cash": 10.39587209,
+  "cash": 0.0,
   "cost_bps_per_side": 10.0,
   "data_errors": {},
-  "drawdown_from_peak_pct": -32.45934,
-  "equity": 10.39587209,
-  "last_processed_bar": "2026-12-30T15:30:00+00:00",
+  "drawdown_from_peak_pct": -32.17814,
+  "equity": 10.43915447,
+  "last_processed_bar": "2026-12-30T21:30:00+00:00",
   "marks_usdt": {
-    "BTCUSDT": 48800.8,
-    "ETHUSDT": 1578.02,
-    "SOLUSDT": 59.9
+    "BTCUSDT": 48965.03,
+    "ETHUSDT": 1572.35,
+    "SOLUSDT": 59.35
   },
   "mode": "paper_only",
   "note": "Public market data and simulated fills only. No exchange credentials or real orders.",
   "peak_equity": 15.39201938,
-  "pnl_usdt": -4.60412791,
-  "position": null,
+  "pnl_usdt": -4.56084553,
+  "position": {
+    "entry_price": 48762.0133,
+    "entry_time": "2026-12-30T21:30:00+00:00",
+    "quantity": 0.00021319612114378575,
+    "strategy": "trend",
+    "symbol": "BTCUSDT"
+  },
   "recent_trades": [
-    {
-      "cost_bps_per_side": 10.0,
-      "fill_price": 60.300239999999995,
-      "quantity": 0.1712362853621553,
-      "reference_price": 60.24,
-      "side": "BUY",
-      "strategy": "trend",
-      "symbol": "SOLUSDT",
-      "time": "2026-12-26T13:20:00+00:00"
-    },
     {
       "cost_bps_per_side": 10.0,
       "fill_price": 59.89005,
@@ -125,9 +121,19 @@
       "strategy": "trend",
       "symbol": "ETHUSDT",
       "time": "2026-12-30T07:20:00+00:00"
+    },
+    {
+      "cost_bps_per_side": 10.0,
+      "fill_price": 48762.0133,
+      "quantity": 0.00021319612114378575,
+      "reference_price": 48713.3,
+      "side": "BUY",
+      "strategy": "trend",
+      "symbol": "BTCUSDT",
+      "time": "2026-12-30T21:30:00+00:00"
     }
   ],
-  "return_pct": -30.69419,
+  "return_pct": -30.40564,
   "starting_cash": 15.0,
   "status": "updated",
   "symbols": [
@@ -135,6 +141,6 @@
     "ETHUSDT",
     "SOLUSDT"
   ],
-  "trade_count": 150,
-  "updated_at": "2026-12-30T15:36:44.308344+00:00"
+  "trade_count": 151,
+  "updated_at": "2026-12-30T21:39:01.434241+00:00"
 }
