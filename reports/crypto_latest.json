@@ -1,31 +1,27 @@
 {
-  "cash": 10.81078751,
+  "cash": 0.0,
   "cost_bps_per_side": 10.0,
   "data_errors": {},
-  "drawdown_from_peak_pct": -29.76368,
-  "equity": 10.81078751,
-  "last_processed_bar": "2026-12-31T09:10:00+00:00",
+  "drawdown_from_peak_pct": -29.82631,
+  "equity": 10.8011472,
+  "last_processed_bar": "2026-12-31T17:15:00+00:00",
   "marks_usdt": {
-    "BTCUSDT": 51109.68,
-    "ETHUSDT": 1640.05,
-    "SOLUSDT": 60.9
+    "BTCUSDT": 49175.94,
+    "ETHUSDT": 1583.37,
+    "SOLUSDT": 59.36
   },
   "mode": "paper_only",
   "note": "Public market data and simulated fills only. No exchange credentials or real orders.",
   "peak_equity": 15.39201938,
-  "pnl_usdt": -4.18921249,
-  "position": null,
+  "pnl_usdt": -4.1988528,
+  "position": {
+    "entry_price": 1584.7831999999999,
+    "entry_time": "2026-12-31T17:15:00+00:00",
+    "quantity": 0.006821619204600847,
+    "strategy": "mean_reversion",
+    "symbol": "ETHUSDT"
+  },
   "recent_trades": [
-    {
-      "cost_bps_per_side": 10.0,
-      "fill_price": 1582.0804999999998,
-      "quantity": 0.006482192083243393,
-      "reference_price": 1580.5,
-      "side": "BUY",
-      "strategy": "trend",
-      "symbol": "ETHUSDT",
-      "time": "2026-12-27T01:25:00+00:00"
-    },
     {
       "cost_bps_per_side": 10.0,
       "fill_price": 1584.3540600000001,
@@ -125,9 +121,19 @@
       "strategy": "trend",
       "symbol": "BTCUSDT",
       "time": "2026-12-31T01:50:00+00:00"
+    },
+    {
+      "cost_bps_per_side": 10.0,
+      "fill_price": 1584.7831999999999,
+      "quantity": 0.006821619204600847,
+      "reference_price": 1583.2,
+      "side": "BUY",
+      "strategy": "mean_reversion",
+      "symbol": "ETHUSDT",
+      "time": "2026-12-31T17:15:00+00:00"
     }
   ],
-  "return_pct": -27.92808,
+  "return_pct": -27.99235,
   "starting_cash": 15.0,
   "status": "updated",
   "symbols": [
@@ -135,6 +141,6 @@
     "ETHUSDT",
     "SOLUSDT"
   ],
-  "trade_count": 152,
-  "updated_at": "2026-12-31T09:15:10.400886+00:00"
+  "trade_count": 153,
+  "updated_at": "2026-12-31T17:22:17.225128+00:00"
 }
